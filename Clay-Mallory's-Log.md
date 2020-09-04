@@ -1,1 +1,1 @@
-Clay's Log
+Started a log page and added milestones to repo
