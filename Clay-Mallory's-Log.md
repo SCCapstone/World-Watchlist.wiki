@@ -1,1 +1,1 @@
-Started a log page and added milestones to repo
+09/04/2020: Started a log page and added milestones to repo
