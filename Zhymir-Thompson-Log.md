@@ -1,0 +1,1 @@
+09/04/2020: I made the personal log page
