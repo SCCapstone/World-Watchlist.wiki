@@ -9,3 +9,9 @@ As Mary I want to be able to see what happened in the last four hours so that I 
 As Mary I want to know if there's news that affects my children so that I can keep them safe.
 
 As Mary I want to be able to get highlights for when I don't have time to read articles all of the way through.
+
+As Mike Wazowski, I want notifications on my phone every morning about weather specifics throughout the day.
+
+As Mike Wazowski, I want instant notifications if there is a change in the weather prediction.
+
+As Mike Wazowski, I want daily news about natural disasters such as storms, hurricanes, or tornadoes within the united states.
