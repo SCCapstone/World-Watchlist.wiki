@@ -9,7 +9,8 @@ for general news, we will definitely be using the [News API](https://newsapi.org
 
 I believe we could also use [RapidAPI](https://rapidapi.com/) for many of our other needed data.
 
-For stock-related news data, we could use [finnhub](https://finnhub.io/)
-For company-related news data, we could use [stocknewsAPI](https://stocknewsapi.com/)
+For stock-related news data, we could use [finnhub](https://finnhub.io/).
+
+For company-related news data, we could use [stocknewsAPI](https://stocknewsapi.com/).
 
 
