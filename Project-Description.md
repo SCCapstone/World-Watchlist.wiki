@@ -14,5 +14,5 @@ For stock-related news data, we could use [finnhub](https://finnhub.io/).
 For company-related news data, we could use [stocknewsAPI](https://stocknewsapi.com/).
 
 # Framework
-We will be using Firebase for the project.
+We will be using Ionic + Firebase for the project.
 
