@@ -1,2 +1,3 @@
 ![](https://user-images.githubusercontent.com/39548848/93001931-a7aa9180-f500-11ea-91d7-7c755f0c8095.png)
-Mary is a 40 year old working mother. After graduating from college she travelled the world and eventually settled into the suburban lifestyle. When she's not working in the office, she's taking care of her two children. Mary wants to be informed on current events but doesn't have the time to search for the topics she's interested in. She uses our app to be aware of what goes on outside of her busy schedule.
+
+Mary is a 40-year-old working mother. After graduating from college she traveled the world and eventually settled into the suburban lifestyle. When she's not working in the office, she's taking care of her two children. Mary wants to be informed on current events but doesn't have the time to search for the topics she's interested in. She uses our app to be aware of what goes on outside of her busy schedule.
