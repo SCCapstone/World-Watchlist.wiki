@@ -1,3 +1,5 @@
+# Sept 19th, 2020
+Communicated with team to discuss pages needed for design milestone. Discussed possible color schemes for app and scheduled design work to take place throughout the upcoming week.
 # Sept 12th, 2020
 Communicated with team to discuss framework and backend possibilities for the mobile app. We concluded that we will use the Ionic Framework and Firebase.
 
