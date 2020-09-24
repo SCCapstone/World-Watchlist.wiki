@@ -1,6 +1,7 @@
 # **Sep 19, 2020**
 
-Discussed about necessary app pages and possible UI design such as color scheme.
+Discussed necessary app pages and possible UI design such as color scheme with the team.
+I Started designing article pages and started working on the research milestone by creating simple apps with ionic/react.
 
 # **Sep 12, 2020**
 
