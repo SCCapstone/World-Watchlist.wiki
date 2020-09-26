@@ -12,4 +12,5 @@ _description: the first page is an empty page when the user has not picked any l
 
 **News Feed Page:**
 _Description: The page shows summaries for the results of entries entered in the topic page. There is a weather button to access weather and a sort/filter button to adjust current news feed. The menu button has links to the topic page, the settings page, and an about section._
+
 ![](https://user-images.githubusercontent.com/39548848/94350039-4f06e880-0018-11eb-8f05-1dace01103c4.png)
