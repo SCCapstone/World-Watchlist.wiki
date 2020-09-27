@@ -1,3 +1,7 @@
+# **Sep 27, 2020**
+
+I finished my article and weather page design. The team got together to discuss the designs we all did collectively.  
+
 # **Sep 19, 2020**
 
 Discussed necessary app pages and possible UI design such as color scheme with the team.
