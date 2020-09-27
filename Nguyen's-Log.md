@@ -1,6 +1,7 @@
 # **Sep 27, 2020**
 
-I finished my article and weather page design. The team got together to discuss the designs we all did collectively.  
+I finished my article and weather page design using Figma. The team got together to discuss the designs we all did collectively and gave feedback
+on each design.
 
 # **Sep 19, 2020**
 
