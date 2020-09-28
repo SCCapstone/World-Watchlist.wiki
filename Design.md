@@ -31,4 +31,4 @@ _Description: The Add Topic page is an extended page from the News Feed Page. Th
 **Main Settings Screen**
 _Description: This is the main settings screen. You can reach the app's home screen by clicking on the home button in the upper left. You can get to settings for Account, Content Filter and Notifications by clicking on their respective buttons.
 
-![](https://user-images.githubusercontent.com/70021147/94379109-4851a180-00fc-11eb-81f2-3f8805a80344.png)
+![Settings Home](https://user-images.githubusercontent.com/70021147/94379709-26f2b480-0100-11eb-923e-9581cd4e2e49.PNG)
