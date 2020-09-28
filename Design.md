@@ -29,6 +29,26 @@ _Description: The Add Topic page is an extended page from the News Feed Page. Th
 ![](https://user-images.githubusercontent.com/54610118/94378435-b0ea4f80-00f7-11eb-90fc-39b5fceeb87d.png)
 
 **Main Settings Screen**
-_Description: This is the main settings screen. You can reach the app's home screen by clicking on the home button in the upper left. You can get to settings for Account, Content Filter and Notifications by clicking on their respective buttons.
+__Description: This is the main settings screen. You can reach the app's home screen by clicking on the home button in the upper left. You can get to settings for Account, Content Filter and Notifications by clicking on their respective buttons._
 
 ![Settings Home](https://user-images.githubusercontent.com/70021147/94379709-26f2b480-0100-11eb-923e-9581cd4e2e49.PNG)
+
+**Account Settings Screen**
+___Description: This screen gives you the option to sign out of your account and to delete your account. Selecting 'Log Out' will show a prompt that asks the user to confirm their decision. Selecting 'Delete Account' will show two prompts asking the user to confirm their decision.___
+
+![Settings Account](https://user-images.githubusercontent.com/70021147/94379991-a339c780-0101-11eb-9a88-911ffede43b8.PNG)
+
+
+
+**Content Filter Screen**
+_This screen gives the user the option to block articles from selected news sources and to prefer articles from favorite sources. For 'block sources', tapping on 'Add to List' will bring up a keyboard and the user will type in a domain name (eg. cnn.com). When they hit enter, the site is added to the list. They can remove items from the list by tapping a list item and deleting the domain text they entered. Tapping 'Favorite Sources' works the same way._
+
+![Settings Content Filter](https://user-images.githubusercontent.com/70021147/94379965-80a7ae80-0101-11eb-8270-506df84581fd.PNG)
+
+**Notifications Screen**
+_This screen gives the user the option to change their notifications settings. They can choose to turn notifications off by tapping the corresponding button. This redirects the user to the appropriate page in the settings app. On iOS, notifications have to be managed through the iOS settings app. If notifications are already turned off, this button prompts the user to turn notifications on. If the tap it, the OS will ask them for confirmation and notifications will be enabled. The next option lets the user choose which sources they receive notifications from. If the list is empty, they will receive notifications from all kinds of sources. Once something is added to the list, they will only receive notifications with articles from sources on the list. Tapping on 'Add to List' will bring up a keyboard and the user will type in a domain name (eg. cnn.com). When they hit enter, the site is added to the list. They can remove items from the list by tapping a list item and deleting the domain text they entered._
+
+
+![Settings Notifications](https://user-images.githubusercontent.com/70021147/94380002-b64c9780-0101-11eb-9e37-207802bc50db.PNG)
+
+
