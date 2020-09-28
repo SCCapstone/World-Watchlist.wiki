@@ -27,3 +27,8 @@ _Description: The Register and Login pages are toggled between each other by cli
 **Add topic page:**
 _Description: The Add Topic page is an extended page from the News Feed Page. The add topic page comes from the menu on the home page and it allows the user to add a new topic, delete a topic and clear all of the topics. When the user clicks the add topic button, it prompts the user to enter a new topic and underneath this button, the app will display 3 randomly fetched current trending topics that the user may want to search. The delete topic button allows the user to delete either the current topic or a previously entered topic. The clear all topics button can be pressed and will clear all current/prior topics entered._
 ![](https://user-images.githubusercontent.com/54610118/94378435-b0ea4f80-00f7-11eb-90fc-39b5fceeb87d.png)
+
+**Main Settings Screen**
+_Description: This is the main settings screen. You can reach the app's home screen by clicking on the home button in the upper left. You can get to settings for Account, Content Filter and Notifications by clicking on their respective buttons.
+
+https://user-images.githubusercontent.com/70021147/94379109-4851a180-00fc-11eb-81f2-3f8805a80344.PNG
