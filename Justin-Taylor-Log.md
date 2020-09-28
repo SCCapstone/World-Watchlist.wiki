@@ -1,3 +1,5 @@
+# Sept 27th, 2020
+Created wireframe design using Figma for the login/register pages. Detailed functionality of these pages on the design wiki. Proceeded to review team's designs with other team members during meeting on Saturday Sept 26th.
 # Sept 19th, 2020
 Communicated with team to discuss pages needed for design milestone. Discussed possible color schemes for app and scheduled design work to take place throughout the upcoming week.
 # Sept 12th, 2020
