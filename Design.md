@@ -41,9 +41,9 @@ __Description: This is the main settings screen. You can reach the app's home sc
 ![Settings Home](https://user-images.githubusercontent.com/70021147/94379709-26f2b480-0100-11eb-923e-9581cd4e2e49.PNG)
 
 **Account Settings Screen**
-_Description: This screen gives you the option to sign out of your account and to delete your account. Selecting 'Log Out' will show a prompt that asks the user to confirm their decision. Selecting 'Delete Account' will show two prompts asking the user to confirm their decision._
+_Description: This screen gives you the option to sign out of your account and to delete your account. Selecting 'Log Out' will show a prompt that asks the user to confirm their decision.
 
-![Settings Account](https://user-images.githubusercontent.com/70021147/94379991-a339c780-0101-11eb-9a88-911ffede43b8.PNG)
+![Settings Account](https://user-images.githubusercontent.com/39196799/94998687-ce00a180-0581-11eb-9400-056263001fea.JPG)
 
 
 
