@@ -3,6 +3,11 @@ _Description: This page contains a login form where already-registered members c
 
 ![](https://user-images.githubusercontent.com/5131645/94369591-a361a500-00b8-11eb-9645-6b7f43ff0c30.png)
 
+
+**Register Page:**
+_Description: The Register and Login pages are toggled between each other by clicking the text at the bottom of the screen. The register page allows users to create accounts so that they can utilize the app. After the register page is filled and submitted it redirects to the home screen if signup credentials are valid._
+![](https://user-images.githubusercontent.com/5131645/94369593-a492d200-00b8-11eb-8c3b-a74d8277da15.png)
+
 **Article Page:**
 
 _description: Clicking on a headline on the home page will lead to an article like this. The page will contain the article's title, author, and content description. the first screen is an article that has a picture and the second screen displays one without a picture. (designed with Figma)_
@@ -19,10 +24,6 @@ _description: This weather page is an optional addon on the homepage if you want
 _Description: The page shows summaries for the results of entries entered in the topic page. There is a weather button to access weather and a sort/filter button to adjust current news feed. The menu button has links to the topic page, the settings page, and an about section._
 
 ![news_feed_square](https://user-images.githubusercontent.com/39548848/94350550-36e59800-001d-11eb-9500-65e061b9976c.png)
-
-**Register Page:**
-_Description: The Register and Login pages are toggled between each other by clicking the text at the bottom of the screen. The register page allows users to create accounts so that they can utilize the app. After the register page is filled and submitted it redirects to the home screen if signup credentials are valid._
-![](https://user-images.githubusercontent.com/5131645/94369593-a492d200-00b8-11eb-8c3b-a74d8277da15.png)
 
 **Add topic page:**
 _Description: The Add Topic page is an extended page from the News Feed Page. The add topic page comes from the menu on the home page and it allows the user to add a new topic, delete a topic and clear all of the topics. When the user clicks the add topic button, it prompts the user to enter a new topic and underneath this button, the app will display 3 randomly fetched current trending topics that the user may want to search. The delete topic button allows the user to delete either the current topic or a previously entered topic. The clear all topics button can be pressed and will clear all current/prior topics entered._
@@ -50,3 +51,9 @@ _Description: This screen gives the user the option to change their notification
 
 
 ![Settings Notifications](https://user-images.githubusercontent.com/70021147/94380002-b64c9780-0101-11eb-9e37-207802bc50db.PNG)
+
+
+![square_v2](https://user-images.githubusercontent.com/39548848/94998675-a578a780-0581-11eb-8e1b-3408d9a2f9b9.png)
+
+
+
