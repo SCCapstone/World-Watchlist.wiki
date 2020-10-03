@@ -14,6 +14,11 @@ Description: The general page format in which the app will look like. The homepa
 
 ![](https://user-images.githubusercontent.com/39196799/94998686-cb9e4780-0581-11eb-8862-453d146ee29d.JPG)
 
+**Friends and Groups**
+
+_Description: The friends page shows the list of friends that a user has in the app. The user can add friends by searching for a user by username. The group page shows groups that the user is a part of. Users can search for groups to request to join. The group owner will have the ability to add and remove users as well as accept and reject requests to join._
+
+![](https://user-images.githubusercontent.com/39548848/94998860-081e7300-0583-11eb-83fe-18c46657e533.png)
 **Article Page:**
 
 _description: Clicking on a headline on the home page will lead to an article like this. The page will contain the article's title, author, and content description. the first screen is an article that has a picture and the second screen displays one without a picture. (designed with Figma)_
