@@ -27,7 +27,7 @@ _description: This weather page is an optional addon on the homepage if you want
 ![](https://user-images.githubusercontent.com/39196799/94348714-76f04f00-000c-11eb-867b-dd9f05bbef62.JPG)
 
 **News Feed Page:**
-_Description: The page shows summaries for the results of entries entered in the topic page. There is a weather button to access weather and a sort/filter button to adjust current news feed. The menu button has links to the topic page, the settings page, and an about section._
+_Description: The page shows summaries for the results of entries entered in the topic page. There is a weather button to access weather and a sort/filter button to adjust the current news feed. The menu button has links to the topic page, the settings page, and an about section._
 
 ![news_feed_square](https://user-images.githubusercontent.com/39548848/94350550-36e59800-001d-11eb-9500-65e061b9976c.png)
 
@@ -36,15 +36,9 @@ _Description: The Add Topic page is an extended page from the News Feed Page. Th
 ![](https://user-images.githubusercontent.com/54610118/94378435-b0ea4f80-00f7-11eb-90fc-39b5fceeb87d.png)
 
 **Main Settings Screen**
-__Description: This is the main settings screen. You can reach the app's home screen by clicking on the home button in the upper left. You can get to settings for Account, Content Filter and Notifications by clicking on their respective buttons._
+__Description: This is the main settings screen. You can reach the app's home screen by clicking on the home button in the upper left. You can get to settings for Account, Content Filter, and Notifications by clicking on their respective buttons._
 
-![Settings Home](https://user-images.githubusercontent.com/70021147/94379709-26f2b480-0100-11eb-923e-9581cd4e2e49.PNG)
-
-**Account Settings Screen**
-_Description: This screen gives you the option to sign out of your account and to delete your account. Selecting 'Log Out' will show a prompt that asks the user to confirm their decision.
-
-![Settings Account](https://user-images.githubusercontent.com/39196799/94998687-ce00a180-0581-11eb-9400-056263001fea.JPG)
-
+![Settings Home](https://user-images.githubusercontent.com/39196799/94998687-ce00a180-0581-11eb-9400-056263001fea.JPG)
 
 
 **Content Filter Screen**
