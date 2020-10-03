@@ -44,7 +44,7 @@ __Description: This is the main settings screen. You can reach the app's home sc
 
 
 **Content Filter Screen**
-_Description: This screen gives the user the option to block articles from selected news sources and to prefer articles from favorite sources. They can remove items from the list by tapping the checkbox so that the list item is unchecked._
+_Description: This screen gives the user the option to not show certain subscribed topics in the News Feed. For instance, if a user is subscribed to US Election news and does not want to currently see any related articles, they can temporarily filter it out of their news feed using this screen._
 
 ![](https://user-images.githubusercontent.com/39548848/94999191-d064fa80-0585-11eb-92c1-bd0e2707e04f.png)
 
