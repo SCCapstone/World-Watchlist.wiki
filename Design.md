@@ -14,9 +14,9 @@ Description: The general page format in which the app will look like. The homepa
 
 ![](https://user-images.githubusercontent.com/39196799/94998686-cb9e4780-0581-11eb-8862-453d146ee29d.JPG)
 
-**Friends and Groups**
+**Add Friends and Create Groups**
 
-_Description: The friends page shows the list of friends that a user has in the app. The user can add friends by searching for a user by username. The group page shows groups that the user is a part of. Users can search for groups to request to join. The group owner will have the ability to add and remove users as well as accept and reject requests to join._
+_Description: The Add friends page allows the user to add friends in the app. The user can add friends by searching for a user by username. The create group page allows the user to create a new group in the app. The user that creates the group will become the group owner. The group owner will have the ability to add and remove users as well as accept and reject requests to join._
 
 ![](https://user-images.githubusercontent.com/39548848/94998860-081e7300-0583-11eb-83fe-18c46657e533.png)
 
@@ -31,11 +31,6 @@ _description: Clicking on a headline on the home page will lead to an article li
 _description: This weather page is an optional addon on the homepage if you want to get notified on weather news. Clicking on the "weather" button will lead to one of these pages. the first page is an empty page when the user has not picked any location to get information or notification. The second page is the input page. The third page is a display of the location that the user picked._
 
 ![](https://user-images.githubusercontent.com/39196799/94348714-76f04f00-000c-11eb-867b-dd9f05bbef62.JPG)
-
-**News Feed Page:**
-_Description: The page shows summaries for the results of entries entered in the topic page. There is a weather button to access weather and a sort/filter button to adjust the current news feed. The menu button has links to the topic page, the settings page, and an about section._
-
-![news_feed_square](https://user-images.githubusercontent.com/39548848/94350550-36e59800-001d-11eb-9500-65e061b9976c.png)
 
 **Add topic page:**
 _Description: The Add Topic page is an extended page from the News Feed Page. The add topic page comes from the tabs on the bottom of the screen and it allows the user to add a new topic, delete a topic and clear all of the topics. The user enters a topic to search for and will tap the subscribe button to add the subscription to their subscription list. The delete topic button allows the user to delete either the current topic or a previously entered topic. The clear all topics button can be pressed and will clear all current/prior topics entered._
