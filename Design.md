@@ -39,7 +39,8 @@ _Description: The page shows summaries for the results of entries entered in the
 
 **Add topic page:**
 _Description: The Add Topic page is an extended page from the News Feed Page. The add topic page comes from the tabs on the bottom of the screen and it allows the user to add a new topic, delete a topic and clear all of the topics. The user enters a topic to search for and will tap the subscribe button to add the subscription to their subscription list. The delete topic button allows the user to delete either the current topic or a previously entered topic. The clear all topics button can be pressed and will clear all current/prior topics entered._
-![](https://user-images.githubusercontent.com/54610118/94378435-b0ea4f80-00f7-11eb-90fc-39b5fceeb87d.png)
+
+![](https://user-images.githubusercontent.com/39548848/94999192-d064fa80-0585-11eb-8a42-1e96b8c82c2b.png)
 
 **Main Settings Screen**
 __Description: This is the main settings screen. You can reach the app's home screen by clicking on the home button in the upper left. You can get to settings for Account, Content Filter, and Notifications by clicking on their respective buttons._
@@ -50,16 +51,12 @@ __Description: This is the main settings screen. You can reach the app's home sc
 **Content Filter Screen**
 _Description: This screen gives the user the option to block articles from selected news sources and to prefer articles from favorite sources. They can remove items from the list by tapping the checkbox so that the list item is unchecked._
 
-![Settings Content Filter](https://user-images.githubusercontent.com/70021147/94379965-80a7ae80-0101-11eb-8270-506df84581fd.PNG)
+![](https://user-images.githubusercontent.com/39548848/94999191-d064fa80-0585-11eb-92c1-bd0e2707e04f.png)
 
 **Notifications Screen**
 _Description: This screen gives the user the option to change their notifications settings. They can choose to turn notifications off by tapping the corresponding button. This redirects the user to the appropriate page in the settings app. On iOS, notifications have to be managed through the iOS settings app. If notifications are already turned off, this button prompts the user to turn notifications on. If the tap it, the OS will ask them for confirmation and notifications will be enabled. The next option lets the user choose which sources they receive notifications from. If the list is empty, they will receive notifications from all kinds of sources. Once something is added to the list, they will only receive notifications with articles from sources on the list. Tapping on 'Add to List' will bring up a keyboard and the user will type in a domain name (eg. cnn.com). When they hit enter, the site is added to the list. They can remove items from the list by tapping a list item and deleting the domain text they entered._
 
 
 ![Settings Notifications](https://user-images.githubusercontent.com/70021147/94380002-b64c9780-0101-11eb-9e37-207802bc50db.PNG)
-
-
-![square_v2](https://user-images.githubusercontent.com/39548848/94998675-a578a780-0581-11eb-8e1b-3408d9a2f9b9.png)
-
 
 
