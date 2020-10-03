@@ -8,6 +8,12 @@ _Description: This page contains a login form where already-registered members c
 _Description: The Register and Login pages are toggled between each other by clicking the text at the bottom of the screen. The register page allows users to create accounts so that they can utilize the app. After the register page is filled and submitted it redirects to the home screen if signup credentials are valid._
 ![](https://user-images.githubusercontent.com/5131645/94369593-a492d200-00b8-11eb-8c3b-a74d8277da15.png)
 
+**General page format, Home Page, Social page**
+
+Description: The general page format in which the app will look like. The homepage will contain all the content based on the subscription you're currently on and the social page will contain the friends that you have and groups you're a part of.
+
+![](https://user-images.githubusercontent.com/39196799/94998686-cb9e4780-0581-11eb-8862-453d146ee29d.JPG)
+
 **Article Page:**
 
 _description: Clicking on a headline on the home page will lead to an article like this. The page will contain the article's title, author, and content description. the first screen is an article that has a picture and the second screen displays one without a picture. (designed with Figma)_
