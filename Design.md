@@ -32,7 +32,7 @@ _Description: The page shows summaries for the results of entries entered in the
 ![news_feed_square](https://user-images.githubusercontent.com/39548848/94350550-36e59800-001d-11eb-9500-65e061b9976c.png)
 
 **Add topic page:**
-_Description: The Add Topic page is an extended page from the News Feed Page. The add topic page comes from the menu on the home page and it allows the user to add a new topic, delete a topic and clear all of the topics. When the user clicks the add topic button, it prompts the user to enter a new topic and underneath this button, the app will display 3 randomly fetched current trending topics that the user may want to search. The delete topic button allows the user to delete either the current topic or a previously entered topic. The clear all topics button can be pressed and will clear all current/prior topics entered._
+_Description: The Add Topic page is an extended page from the News Feed Page. The add topic page comes from the tabs on the bottom of the screen and it allows the user to add a new topic, delete a topic and clear all of the topics. The user enters a topic to search for and will tap the subscribe button to add the subscription to their subscription list. The delete topic button allows the user to delete either the current topic or a previously entered topic. The clear all topics button can be pressed and will clear all current/prior topics entered._
 ![](https://user-images.githubusercontent.com/54610118/94378435-b0ea4f80-00f7-11eb-90fc-39b5fceeb87d.png)
 
 **Main Settings Screen**
@@ -42,7 +42,7 @@ __Description: This is the main settings screen. You can reach the app's home sc
 
 
 **Content Filter Screen**
-_Description: This screen gives the user the option to block articles from selected news sources and to prefer articles from favorite sources. For 'block sources', tapping on 'Add to List' will bring up a keyboard and the user will type in a domain name (eg. cnn.com). When they hit enter, the site is added to the list. They can remove items from the list by tapping a list item and deleting the domain text they entered. Tapping 'Favorite Sources' works the same way._
+_Description: This screen gives the user the option to block articles from selected news sources and to prefer articles from favorite sources. They can remove items from the list by tapping the checkbox so that the list item is unchecked._
 
 ![Settings Content Filter](https://user-images.githubusercontent.com/70021147/94379965-80a7ae80-0101-11eb-8270-506df84581fd.PNG)
 
