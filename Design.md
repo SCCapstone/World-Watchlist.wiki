@@ -10,7 +10,7 @@ _Description: The Register and Login pages are toggled between each other by cli
 
 **General page format, Home Page, Social page**
 
-Description: The general page format in which the app will look like. The homepage will contain all the content based on the subscription you're currently on and the social page will contain the friends that you have and groups you're a part of.
+Description: The general page format in which the app will look like. The homepage will contain all the content based on the subscription you're currently on and the social page will contain the friends that you have and groups you're a part of. The widgets at the top of the social tabs will allow you to add friends/groups.
 
 ![](https://user-images.githubusercontent.com/39196799/94998686-cb9e4780-0581-11eb-8862-453d146ee29d.JPG)
 
