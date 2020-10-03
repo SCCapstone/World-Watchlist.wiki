@@ -1,3 +1,7 @@
+# **Oct 3, 2020**
+
+Discussed with the team about the features issue and came up with a new group/friends feature. I re-formatted the wiki page with the new designs to make it more readable.
+
 # **Sep 27, 2020**
 
 I finished my article and weather page design using Figma. The team got together to discuss the designs we all did collectively and gave feedback
