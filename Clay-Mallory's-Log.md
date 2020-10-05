@@ -1,4 +1,4 @@
-09/27/20: Helped to redesign the pages in Figma to be more aesthetically consistent and user-friendly. Also discussed new features for the app and outlined how we want them to work. Continued to learn Ionic.
+10/04/20: Helped to redesign the pages in Figma to be more aesthetically consistent and user-friendly. Also discussed new features for the app and outlined how we want them to work. Continued to learn Ionic.
 
 09/27/20: Created a design for all of the settings page and roughly sketched out what the functionality will be. Also worked with the team to review everyone's design.
 
