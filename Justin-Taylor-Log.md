@@ -1,3 +1,5 @@
+# October 5th, 2020
+Discussed additional group requirements with group during team meeting. Created figma designs for new pages and reworked existing figma designs for add topics page and home page.
 # Sept 27th, 2020
 Created wireframe design using Figma for the login/register pages. Detailed functionality of these pages on the design wiki. Proceeded to review team's designs with other team members during meeting on Saturday Sept 26th.
 # Sept 19th, 2020
