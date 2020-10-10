@@ -1,11 +1,18 @@
 **Login Page:**
-_Description: This page contains a login form where already-registered members can login with their email and password. The page also features a reset password button in the event a user forgets their password that will send them a reset password email. The login and register pages are toggled between each other by clicking the text at the bottom of the screen. The login page will redirect to the home page if the login credentials are valid._
+
+1.2 – User can log in with email and password
+
+1.3 – User can reset password
 
 ![](https://user-images.githubusercontent.com/5131645/94369591-a361a500-00b8-11eb-9645-6b7f43ff0c30.png)
 
 
 **Register Page:**
+
 _Description: The Register and Login pages are toggled between each other by clicking the text at the bottom of the screen. The register page allows users to create accounts so that they can utilize the app. After the register page is filled and submitted it redirects to the home screen if signup credentials are valid._
+
+1.1 – User can register with a unique username and a password
+
 ![](https://user-images.githubusercontent.com/5131645/94369593-a492d200-00b8-11eb-8c3b-a74d8277da15.png)
 
 **General page format, Home Page, Social page**
