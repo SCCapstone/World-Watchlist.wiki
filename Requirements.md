@@ -14,6 +14,7 @@
 ![](https://user-images.githubusercontent.com/5131645/94369593-a492d200-00b8-11eb-8c3b-a74d8277da15.png)
 
 **General page format, Home Page, Social page**
+Home Page:
 
 4.1 - Users can view articles from their list of subscribed sources
 
