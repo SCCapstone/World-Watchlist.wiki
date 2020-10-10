@@ -38,7 +38,10 @@ _Description: The Add Topic page is an extended page from the News Feed Page. Th
 ![](https://user-images.githubusercontent.com/39548848/94999192-d064fa80-0585-11eb-8a42-1e96b8c82c2b.png)
 
 **Main Settings Screen**
-__Description: This is the main settings screen. You can reach the app's home screen by clicking on the home button in the upper left. You can get to settings for Account, Content Filter, and Notifications by clicking on their respective buttons._
+5.1 Account Settings: Users can logout/delete account
+
+5.3 Sound: User can choose if article audio autoplays
+5.4 User can change color settings
 
 ![Settings Home](https://user-images.githubusercontent.com/39196799/94998687-ce00a180-0581-11eb-9400-056263001fea.JPG)
 
@@ -49,7 +52,7 @@ _Description: This screen gives the user the option to not show certain subscrib
 ![](https://user-images.githubusercontent.com/39548848/94999191-d064fa80-0585-11eb-92c1-bd0e2707e04f.png)
 
 **Notifications Screen**
-_Description: This screen gives the user the option to change their notifications settings. They can choose to turn notifications off by tapping the corresponding button. This redirects the user to the appropriate page in the settings app. On iOS, notifications have to be managed through the iOS settings app. If notifications are already turned off, this button prompts the user to turn notifications on. If the tap it, the OS will ask them for confirmation and notifications will be enabled. The next option lets the user choose which sources they receive notifications from. If the list is empty, they will receive notifications from all kinds of sources. Once something is added to the list, they will only receive notifications with articles from sources on the list. Tapping on 'Add to List' will bring up a keyboard and the user will type in a domain name (eg. cnn.com). When they hit enter, the site is added to the list. They can remove items from the list by tapping a list item and deleting the domain text they entered._
+5.2 Notification Settings: Users can turn notifications on/off, can also choose which topics notify, can also change notification settings for messaging
 
 
 ![Settings Notifications](https://user-images.githubusercontent.com/70021147/94380002-b64c9780-0101-11eb-9e37-207802bc50db.PNG)
