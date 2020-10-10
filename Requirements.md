@@ -9,15 +9,21 @@
 
 **Register Page:**
 
-_Description: The Register and Login pages are toggled between each other by clicking the text at the bottom of the screen. The register page allows users to create accounts so that they can utilize the app. After the register page is filled and submitted it redirects to the home screen if signup credentials are valid._
-
 1.1 – User can register with a unique username and a password
 
 ![](https://user-images.githubusercontent.com/5131645/94369593-a492d200-00b8-11eb-8c3b-a74d8277da15.png)
 
 **General page format, Home Page, Social page**
 
-Description: The general page format in which the app will look like. The homepage will contain all the content based on the subscription you're currently on and the social page will contain the friends that you have and groups you're a part of. The widgets at the top of the social tabs will allow you to add friends/groups.
+4.1 - Users can view articles from their list of subscribed sources
+
+4.2 - Users can filter their list of subscribed sources
+
+4.3 - Users can add/Remove subscriptions
+
+4.4 - Users can access Social Page
+
+4.5 - Users can access Settings Page
 
 ![](https://user-images.githubusercontent.com/39196799/94998686-cb9e4780-0581-11eb-8862-453d146ee29d.JPG)
 
