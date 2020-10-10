@@ -44,7 +44,13 @@ _description: Clicking on a headline on the home page will lead to an article li
 
 **Weather pages:**
 
-_description: This weather page is an optional addon on the homepage if you want to get notified on weather news. Clicking on the "weather" button will lead to one of these pages. the first page is an empty page when the user has not picked any location to get information or notification. The second page is the input page. The third page is a display of the location that the user picked._
+6.1 – users can add/delete location (State, City, Address) for weather notification.
+
+6.2 – users can view weather details of all weekdays.
+
+6.3 – users can click on specifics days to get more details.
+
+6.4 – users can go to the notification feature to specify when you get notified.
 
 ![](https://user-images.githubusercontent.com/39196799/94348714-76f04f00-000c-11eb-867b-dd9f05bbef62.JPG)
 
