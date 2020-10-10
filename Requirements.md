@@ -30,7 +30,9 @@ Home Page:
 
 **Add Friends and Create Groups**
 
-_Description: The Add friends page allows the user to add friends in the app. The user can add friends by searching for a user by username. The create group page allows the user to create a new group in the app. The user that creates the group will become the group owner. The group owner will have the ability to add and remove users as well as accept and reject requests to join._
+2.1 – users can search for people to add friends and remove friends.
+
+2.2 - users can create groups.
 
 ![](https://user-images.githubusercontent.com/39548848/94998860-081e7300-0583-11eb-83fe-18c46657e533.png)
 
