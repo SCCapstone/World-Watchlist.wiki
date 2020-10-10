@@ -27,7 +27,6 @@ Home Page:
 
 2.5 - Users can see group-list and see members in group-list and chat/share.
 
-2.6 - Users can maneuver between the newsfeed tab, social tab, and settings tab.
 
 
 ![](https://user-images.githubusercontent.com/39196799/94998686-cb9e4780-0581-11eb-8862-453d146ee29d.JPG)
