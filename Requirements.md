@@ -58,6 +58,4 @@ _Description: This screen gives the user the option to not show certain subscrib
 ![Settings Notifications](https://user-images.githubusercontent.com/70021147/94380002-b64c9780-0101-11eb-9e37-207802bc50db.PNG)
 
 
-DEF
-
 
