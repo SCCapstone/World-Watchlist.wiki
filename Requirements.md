@@ -33,23 +33,23 @@ Home Page:
 
 **Add topic page:**
 
-4.1 Users can search for the desired topic subscription and will appear on their list of subscribed.
+3.1 Users can search for the desired topic subscription and will appear on their list of subscribed.
 
 ![](https://user-images.githubusercontent.com/39548848/94999192-d064fa80-0585-11eb-8a42-1e96b8c82c2b.png)
 
 **Content Filter Screen**
 
-3.1 - Users can view articles from their list of subscribed sources
+3.2 - Users can view articles from their list of subscribed sources
 
-3.2 - Users can filter their list of subscribed sources
+3.3 - Users can filter their list of subscribed sources
 
 ![](https://user-images.githubusercontent.com/39548848/94999191-d064fa80-0585-11eb-92c1-bd0e2707e04f.png)
 
 **Add Friends and Create Groups**
 
-4.2 – users can search for people to add friends and remove friends.
+4.1 – users can search for people to add friends and remove friends.
 
-4.3 - users can create groups and remove the group you are in.
+4.2 - users can create groups and remove the group you are in.
 
 ![](https://user-images.githubusercontent.com/39548848/94998860-081e7300-0583-11eb-83fe-18c46657e533.png)
 
