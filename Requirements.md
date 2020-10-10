@@ -70,8 +70,8 @@ _Description: The Add Topic page is an extended page from the News Feed Page. Th
 **Main Settings Screen**
 5.1 Account Settings: Users can logout/delete account
 
-5.3 Sound: User can choose if article audio autoplays
-5.4 User can change color settings
+
+
 
 ![Settings Home](https://user-images.githubusercontent.com/39196799/94998687-ce00a180-0581-11eb-9400-056263001fea.JPG)
 
@@ -85,7 +85,16 @@ _Description: This screen gives the user the option to not show certain subscrib
 5.2 Notification Settings: Users can turn notifications on/off, can also choose which topics notify, can also change notification settings for messaging
 
 
-![Settings Notifications](https://user-images.githubusercontent.com/70021147/94380002-b64c9780-0101-11eb-9e37-207802bc50db.PNG)
+![notifications](https://user-images.githubusercontent.com/70021147/95662584-f5b5b380-0b05-11eb-8a42-f67be5c8545d.PNG)
+
+5.3 Sound: User can choose if article audio autoplays
+![sound settings](https://user-images.githubusercontent.com/70021147/95662575-e46ca700-0b05-11eb-90f8-f1e27875c12a.PNG)
+
+5.4 User can change color settings
+
+![themes](https://user-images.githubusercontent.com/70021147/95662589-fbab9480-0b05-11eb-9e2c-0d1468fa0fb1.PNG)
+
+
 
 
 
