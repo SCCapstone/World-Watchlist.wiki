@@ -26,13 +26,21 @@ Home Page:
 
 4.5 - Users can access Settings Page
 
+4.6 - Users can see friend-list and chat and share.
+
+4.7 - Users can see group-list and see members in group-list and chat/share.
+
+
+
+
+
 ![](https://user-images.githubusercontent.com/39196799/94998686-cb9e4780-0581-11eb-8862-453d146ee29d.JPG)
 
 **Add Friends and Create Groups**
 
 2.1 – users can search for people to add friends and remove friends.
 
-2.2 - users can create groups.
+2.2 - users can create groups and remove the group you are in.
 
 ![](https://user-images.githubusercontent.com/39548848/94998860-081e7300-0583-11eb-83fe-18c46657e533.png)
 
