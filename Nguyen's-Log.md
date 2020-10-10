@@ -1,3 +1,7 @@
+# **Oct 10, 2020**
+
+Discussed with the team about the requirement features for each design page. Clay created a wiki page and I edited parts of the home-page and weather page. I finished most of what needs to be done for the research milestone.
+
 # **Oct 3, 2020**
 
 Discussed with the team about the features issue and came up with a new group/friends feature. I re-formatted the wiki page with the new designs to make it more readable.
