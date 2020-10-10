@@ -20,6 +20,11 @@ Home Page:
 
 4.2 - Users can filter their list of subscribed sources
 
+**Content Filter Screen**
+_Description: This screen gives the user the option to not show certain subscribed topics in the News Feed. For instance, if a user is subscribed to US Election news and does not want to currently see any related articles, they can temporarily filter it out of their news feed using this screen._
+
+![](https://user-images.githubusercontent.com/39548848/94999191-d064fa80-0585-11eb-92c1-bd0e2707e04f.png)
+
 4.3 - Users can add/Remove subscriptions
 
 4.4 - Users can access Social Page
@@ -76,10 +81,7 @@ _Description: The Add Topic page is an extended page from the News Feed Page. Th
 ![Settings Home](https://user-images.githubusercontent.com/39196799/94998687-ce00a180-0581-11eb-9400-056263001fea.JPG)
 
 
-**Content Filter Screen**
-_Description: This screen gives the user the option to not show certain subscribed topics in the News Feed. For instance, if a user is subscribed to US Election news and does not want to currently see any related articles, they can temporarily filter it out of their news feed using this screen._
 
-![](https://user-images.githubusercontent.com/39548848/94999191-d064fa80-0585-11eb-92c1-bd0e2707e04f.png)
 
 **Notifications Screen**
 5.2 Notification Settings: Users can turn notifications on/off, can also choose which topics notify, can also change notification settings for messaging
