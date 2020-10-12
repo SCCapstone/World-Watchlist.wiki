@@ -1,4 +1,4 @@
-###October 11th, 2020
+### October 11th, 2020
 Reviewed requirement milestone and made minor changes. Completed research milestone. Video can be found at https://www.youtube.com/watch?v=vMQo-2830tM&feature=youtu.be
 
 ### October 5th, 2020
