@@ -1,3 +1,9 @@
+# **Oct 12, 2020**
+(forgot to give link in the personal log, but finished before due date)
+
+personal repo: https://github.com/SCCapstone/m3-nvnguyen-ki
+video demonstration: https://www.youtube.com/watch?v=ybvlPwH4-pM&feature=youtu.be 
+
 # **Oct 10, 2020**
 
 Discussed with the team about the requirement features for each design page. Clay created a wiki page and I edited parts of the home-page and weather page. I finished most of what needs to be done for the research milestone.
