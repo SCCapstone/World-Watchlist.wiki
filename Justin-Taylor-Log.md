@@ -1,5 +1,6 @@
 ### October 11th, 2020
 Reviewed requirement milestone and made minor changes. Completed research milestone. Video can be found at https://www.youtube.com/watch?v=vMQo-2830tM&feature=youtu.be
+***
 https://github.com/SCCapstone/m3-justinelijahtaylor
 ### October 5th, 2020
 Discussed additional group requirements with group during team meeting. Created figma designs for new pages and reworked existing figma designs for add topics page and home page.
