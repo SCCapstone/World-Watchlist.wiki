@@ -3,6 +3,8 @@ Helped with Requirements page
 
 Worked on research milestone
 
+_Link to repo:_ https://github.com/SCCapstone/m3-zhymirt
+
 _Link to the demo video:_ https://youtu.be/unttWbr1014
 
 \* Sorry I forgot how to tell left from right
