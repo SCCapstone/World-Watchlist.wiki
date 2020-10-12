@@ -1,3 +1,7 @@
+### 10/11/20
+Met with team to discuss requirements milestone. Designed the article page and favorites page. Used figma to create designs. Also worked on and completed research milestone. 
+
+
 ### 09/27/20 
 Met with team to discuss designs of pages. Designed the "add topic" prototype page for the app. Used figma to create design of page. 
 
