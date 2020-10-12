@@ -64,6 +64,8 @@ Home Page:
 
 ![](https://user-images.githubusercontent.com/39196799/94346827-566cc880-fffd-11ea-8f98-d3a5c2dc9f2d.JPG)
 
+![](https://user-images.githubusercontent.com/54610118/95694532-87a1e700-0c00-11eb-90c0-b86baf039d38.png)
+
 
 **Weather pages:**
 
