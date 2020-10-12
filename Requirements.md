@@ -58,7 +58,12 @@ Home Page:
 **Article Page:**
 5.1 - Users can read articles in-app without opening an external browser.
 
+5.2 - Users can add articles of their liking to their favorites tab 
+
+5.3 - Users can send articles of their choice to another user or through email and text
+
 ![](https://user-images.githubusercontent.com/39196799/94346827-566cc880-fffd-11ea-8f98-d3a5c2dc9f2d.JPG)
+
 
 **Weather pages:**
 
