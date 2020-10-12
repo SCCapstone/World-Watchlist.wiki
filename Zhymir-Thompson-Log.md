@@ -4,6 +4,8 @@ Helped with Requirements page
 Worked on research milestone
 
 _Link to the demo video:_ https://youtu.be/unttWbr1014
+
+\* Sorry I forgot how to tell left from right
 ### 10/03/2020
 Put new pages into Design wiki
 ### 09/26/2020
