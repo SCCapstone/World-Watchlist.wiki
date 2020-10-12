@@ -56,15 +56,20 @@ Home Page:
 ![](https://user-images.githubusercontent.com/39548848/94998860-081e7300-0583-11eb-83fe-18c46657e533.png)
 
 **Article Page:**
+
 5.1 - Users can read articles in-app without opening an external browser.
 
 5.2 - Users can add articles of their liking to their favorites tab 
 
 5.3 - Users can send articles of their choice to another user or through email and text
 
+5.4 - Users can view their favorites page and remove articles saved here
+
 ![](https://user-images.githubusercontent.com/39196799/94346827-566cc880-fffd-11ea-8f98-d3a5c2dc9f2d.JPG)
 
 ![](https://user-images.githubusercontent.com/54610118/95694532-87a1e700-0c00-11eb-90c0-b86baf039d38.png)
+
+![](https://user-images.githubusercontent.com/54610118/95694897-63470a00-0c02-11eb-9947-836128728218.png)
 
 
 **Weather pages:**
