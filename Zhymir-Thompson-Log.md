@@ -1,5 +1,10 @@
-10/03/2020: Put new pages into Design wiki
-09/26/2020: Finished News Feed page design and added to design wiki
-09/17/2020: Set up Ionic on PC and began work on test app
-09/12/2020: Added persona and user stories for "Mary"
-09/04/2020: I made the personal log page
+### 10/03/2020
+Put new pages into Design wiki
+### 09/26/2020
+Finished News Feed page design and added to design wiki
+### 09/17/2020
+Set up Ionic on PC and began work on test app
+### 09/12/2020
+Added persona and user stories for "Mary"
+### 09/04/2020
+I made the personal log page
