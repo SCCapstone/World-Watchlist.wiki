@@ -1,7 +1,7 @@
 # **Oct 12, 2020**
-(forgot to give link in the personal log, but finished before due date)
+(forgot to give link in the personal log for research milestone, but finished before due date)
 
-personal repo: https://github.com/SCCapstone/m3-nvnguyen-ki
+Research milestone repo: https://github.com/SCCapstone/m3-nvnguyen-ki
 
 video demonstration: https://www.youtube.com/watch?v=ybvlPwH4-pM&feature=youtu.be 
 
