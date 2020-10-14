@@ -1,3 +1,9 @@
+**APIs/Sources:**
+
+0.1 - Use newsAPI/RSS feed to get URLs to scrape or content to display.
+
+0.2 - Use ClimaCell or WeatherStack for any weather news and detail.
+
 **Login Page:**
 
 1.1 – User can log in with email and password
