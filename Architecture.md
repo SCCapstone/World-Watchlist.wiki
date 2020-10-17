@@ -1,5 +1,6 @@
 This wiki page will contain the deliverables for the Architecture Milestone
 Due Oct 18, 2020
+## Views
 
 **Authentication**
 
@@ -40,3 +41,20 @@ link: https://user-images.githubusercontent.com/39548848/94998860-081e7300-0583-
 **Settings**
 
 ![](https://camo.githubusercontent.com/7221eefe8f490e0cc1b4bfa44d048adbe267e4cd/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f6174746163686d656e74732f3734353739363538393136373138313833332f3736373039363936343737313837323831382f66697265666f785f5a73384f3175516437522e706e67)
+
+## Database Schema
+**Users**
+
+![](https://user-images.githubusercontent.com/39548848/96351683-1b553680-108b-11eb-946e-db12ff0b8ce8.png)
+
+**Groups**
+
+![](https://user-images.githubusercontent.com/39548848/96351684-1b553680-108b-11eb-8bb5-82d884fe7e8f.png)
+
+**Message**
+
+https://user-images.githubusercontent.com/39548848/96351685-1bedcd00-108b-11eb-9217-9f43ce70a559.png
+
+**Subscriptions**
+
+![](https://user-images.githubusercontent.com/39548848/96351686-1bedcd00-108b-11eb-82e9-89f3ce20ae20.png)
