@@ -42,6 +42,12 @@ __Description: This is the main settings screen. You can reach the app's home sc
 
 ![Settings Home](https://user-images.githubusercontent.com/39196799/94998687-ce00a180-0581-11eb-9400-056263001fea.JPG)
 
+**Chat View**
+
+_Description: message friends and groups._
+
+![Settings Home](https://user-images.githubusercontent.com/39196799/96351222-0f1baa00-1088-11eb-984e-5ee593609c01.JPG)
+
 
 **Content Filter Screen**
 _Description: This screen gives the user the option to not show certain subscribed topics in the News Feed. For instance, if a user is subscribed to US Election news and does not want to currently see any related articles, they can temporarily filter it out of their news feed using this screen._
