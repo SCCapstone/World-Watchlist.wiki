@@ -1,3 +1,6 @@
+### 10/17/20
+Met with team do get architecture milestone completed. Helped to create structured UML diagram and worked on the Friends & Groups view page. Used figma to edit design pages.
+
 ### 10/11/20
 Met with team to discuss requirements milestone. Designed the article page and favorites page. Used figma to create designs. Also worked on and completed research milestone. 
 
