@@ -1,6 +1,14 @@
 This wiki page will contain the deliverables for the Architecture Milestone
 Due Oct 18, 2020
-
+Firebase Firestore Schema:
+Collection: Users
+Documents: individual users
+fields:
+  userid: string
+  profilepicture: string (link)
+  friendList: string[]
+  subscriptionList: string[]
+  groupList: string[]
 **Authentication**
 
 ![](https://camo.githubusercontent.com/31ac5e8867f2af1792a48198605d1e4520afa557/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f6174746163686d656e74732f3734353739363538393136373138313833332f3736373039363037333539393834343430322f66697265666f785f586145366a67745472792e706e67)
