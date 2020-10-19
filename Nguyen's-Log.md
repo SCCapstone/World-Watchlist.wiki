@@ -1,3 +1,7 @@
+# **Oct 18, 2020**
+
+I Came up with the weather and chat view for the architecture milestone and created a chat page design in Figma.
+
 # **Oct 10, 2020**
 
 Discussed with the team about the requirement features for each design page. Clay created a wiki page and I edited parts of the home-page and weather page. I finished most of what needs to be done for the research milestone.
