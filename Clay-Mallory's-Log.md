@@ -1,3 +1,5 @@
+10/25/20: Talked through source control in meeting and became more familiar with GitHub. Made several changes, commits and merges.
+
 10/18/20: Helped with architecture/UML diagram discussions. Continued to tinker with Ionic and Firebase.
 
 10/11/20: Designed new settings pages in Figma and did the settings portion of the requirements deliverable on the wiki. Met with the group to discuss exactly what we want the requirements to be for each part of the app. Continued to learn Ionic and implemented some of what I have learned in the research milestone. Link to repo: https://github.com/SCCapstone/m3-clay34207
