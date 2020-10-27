@@ -1,5 +1,9 @@
 # **Oct 18, 2020**
 
+I started the GitHub repo and made some commits/merges as well as worked on the Readme.
+
+# **Oct 18, 2020**
+
 I Came up with the weather and chat view for the architecture milestone and created a chat page design in Figma.
 
 # **Oct 10, 2020**
