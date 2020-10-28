@@ -1,3 +1,7 @@
+### October 26th, 2020
+I made minor edits to the Readme and made commits/merges to the worldwatchlist repository.
+###October 18th, 2020
+Designed database schema for architecture milestone. Helped create designs for architecture milestone.
 ### October 11th, 2020
 Reviewed requirement milestone and made minor changes. Completed research milestone. Video can be found at https://www.youtube.com/watch?v=vMQo-2830tM&feature=youtu.be
 ***
