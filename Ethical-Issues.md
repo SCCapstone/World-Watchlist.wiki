@@ -8,3 +8,4 @@
 
 
 **Can your software be abused by some users to cause harm to other users? or to the public at large? How do you mitigate it?**
+- There is nothing within our app that can allow users to abuse and harm other users.
