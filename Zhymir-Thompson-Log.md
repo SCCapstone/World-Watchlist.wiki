@@ -1,3 +1,10 @@
+### 10/31/2020
+Helped with concerns
+
+### 10/18/2020
+Practiced GitHub adds, commits, pushes, and merges
+
+Added to README
 ### 10/11/2020
 Helped with Requirements page
 
