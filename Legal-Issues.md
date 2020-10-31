@@ -7,4 +7,4 @@ The articles our app provides are the intellectual property of the people/organi
 
 **Can your users use your app to break the law? post copyright works on your webapp? steal information? etc.**
 
-Our app offers a messaging feature that, like all other software with messaging/user communication functionality, can be abused in some way. Users could potentially send links to illegal or pirated material through our app.
+Our app offers a messaging feature that, like all other software with messaging/user communication functionality, can be abused in some way. Users could potentially send links to illegal or pirated material through our app. We will offer a report feature that allows users to report illegal/nsfw/nsfl content.
