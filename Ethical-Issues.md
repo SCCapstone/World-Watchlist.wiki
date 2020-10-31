@@ -1,6 +1,6 @@
 **Are users’ privacy expectations met by your software?**
 
-- Yes, all users' information such as username/password and personal data will be stored and private to that particular user only.
+- Yes, all users' information such as email, password, and personal data will be stored and private to that particular user only.
 
 **Could the use of your software result in racial, gender, religious, or any other type of discrimination? How does your software try to mitigate this problem?**
 
