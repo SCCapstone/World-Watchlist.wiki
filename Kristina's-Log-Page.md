@@ -1,3 +1,9 @@
+### 10/31/20
+
+
+### 10/24/20
+
+
 ### 10/17/20
 Met with team do get architecture milestone completed. Helped to create structured UML diagram and worked on the Friends & Groups view page. Used figma to edit design pages.
 
