@@ -1,8 +1,8 @@
 ### 10/31/20
-
+Helped brainstorm for legal wiki. Going to begin working on different issues in Github. 
 
 ### 10/24/20
-
+Made edits to code in Github repo. Was able to pull code and make commits. Working on merging my branch with master. Still trying to learn iconic. Modified new Readme file as well
 
 ### 10/17/20
 Met with team do get architecture milestone completed. Helped to create structured UML diagram and worked on the Friends & Groups view page. Used figma to edit design pages.
