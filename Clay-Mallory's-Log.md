@@ -1,3 +1,5 @@
+11/02/2020: Worked on the legal wiki page and continued to learn Ionic. Also met with the team to discuss the POC milestone responsibilities.
+
 10/25/20: Talked through source control in meeting and became more familiar with GitHub. Made several changes, commits and merges.
 
 10/18/20: Helped with architecture/UML diagram discussions. Continued to tinker with Ionic and Firebase.
