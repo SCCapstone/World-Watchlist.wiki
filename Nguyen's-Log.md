@@ -1,12 +1,16 @@
-# **Oct 27, 2020**
+**Nov 1, 2020**
+
+I discussed and Worked on the ethical, legal, and security considerations milestone with team members.
+
+**Oct 27, 2020**
 
 I started the GitHub repo and made some commits/merges as well as worked on the Readme.
 
-# **Oct 18, 2020**
+**Oct 18, 2020**
 
 I Came up with the weather and chat view for the architecture milestone and created a chat page design in Figma.
 
-# **Oct 10, 2020**
+**Oct 10, 2020**
 
 Discussed with the team about the requirement features for each design page. Clay created a wiki page and I edited parts of the home-page and weather page. I finished most of what needs to be done for the research milestone.
 
@@ -14,24 +18,24 @@ Research milestone repo: https://github.com/SCCapstone/m3-nvnguyen-ki
 
 video demonstration: https://www.youtube.com/watch?v=ybvlPwH4-pM&feature=youtu.be 
 
-# **Oct 3, 2020**
+**Oct 3, 2020**
 
 Discussed with the team about the features issue and came up with a new group/friends feature. I re-formatted the wiki page with the new designs to make it more readable.
 
-# **Sep 27, 2020**
+**Sep 27, 2020**
 
 I finished my article and weather page design using Figma. The team got together to discuss the designs we all did collectively and gave feedback
 on each design.
 
-# **Sep 19, 2020**
+**Sep 19, 2020**
 
 Discussed necessary app pages and possible UI design such as color scheme with the team.
 I Started designing article pages and started working on the research milestone.
 
-# **Sep 12, 2020**
+**Sep 12, 2020**
 
 Created persona and user stories for Mike Wazowski.
 
-# **Sep 4, 2020**
+**Sep 4, 2020**
 
 Started on the personal log. Added Milestones to the repo.
