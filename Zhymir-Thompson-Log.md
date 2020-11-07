@@ -1,3 +1,6 @@
+### 11/7/2020
+Helped with scraping task
+
 ### 10/31/2020
 Helped with concerns
 
