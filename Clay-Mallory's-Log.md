@@ -1,3 +1,5 @@
+11/08/2020: Coordinated meeting times to work on messaging/authentication and began looking at how to implement.
+
 11/02/2020: Worked on the legal wiki page and continued to learn Ionic. Also met with the team to discuss the POC milestone responsibilities.
 
 10/25/20: Talked through source control in meeting and became more familiar with GitHub. Made several changes, commits and merges.
