@@ -1,3 +1,7 @@
+### November 8th, 2020
+Nothing this week.
+### November 1st, 2020
+Worked on security portion of the consideration milestone.
 ### October 26th, 2020
 I made minor edits to the Readme and made commits/merges to the worldwatchlist repository.
 ### October 18th, 2020
