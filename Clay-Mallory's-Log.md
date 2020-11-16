@@ -1,3 +1,5 @@
+11/15/2020: Worked with Justin on the authentication aspect of the app and got login/registration working as well as a basic but usable interface going for both. Discussed plans to work on messaging over the next week or two and set tentative deadlines in order to have time for testing.
+
 11/08/2020: Coordinated meeting times to work on messaging/authentication and began looking at how to implement.
 
 11/02/2020: Worked on the legal wiki page and continued to learn Ionic. Also met with the team to discuss the POC milestone responsibilities.
