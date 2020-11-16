@@ -1,3 +1,11 @@
+**Nov 14, 2020**
+
+Collected RSS feeds and started creating functions to obtain links, description, the title from those RSS feeds.
+
+**Nov 7, 2020**
+
+Started discussing and working on the scraper function with Zhymir.
+
 **Nov 1, 2020**
 
 I discussed and Worked on the ethical, legal, and security considerations milestone with team members.
