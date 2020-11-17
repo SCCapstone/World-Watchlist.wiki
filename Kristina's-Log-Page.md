@@ -1,3 +1,7 @@
+### 11/14/20
+Started on "maneuver through 3 tabs" issue for application demo. Will be working with teams members to complete this issue and contribute to 
+
+
 ### 10/31/20
 Helped brainstorm for legal wiki. Going to begin working on different issues in Github. 
 
