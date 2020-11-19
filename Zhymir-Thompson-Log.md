@@ -1,3 +1,6 @@
+### 11/18/2020
+Converted scraping script to set of functions for generalizing
+
 ### 11/7/2020
 Helped with scraping task
 
