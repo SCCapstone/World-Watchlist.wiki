@@ -1,4 +1,7 @@
 ### 11/14/20
+Met with group to discuss updates. Finishing last edits to "maneuver through 3 tabs" issue for application demo. 
+
+### 11/14/20
 Started on "maneuver through 3 tabs" issue for application demo. Will be working with teams members to complete this issue and contribute to "add and remove friends" issue
 
 ### 10/31/20
