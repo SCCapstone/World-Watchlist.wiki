@@ -1,3 +1,5 @@
+11/22/2020: Slower week since my partner was sick. Looked into messaging implementation and discussed design and goal details with the team. Should have POC demo wrapped up entirely this wek.
+
 11/15/2020: Worked with Justin on the authentication aspect of the app and got login/registration working as well as a basic but usable interface going for both. Discussed plans to work on messaging over the next week or two and set tentative deadlines in order to have time for testing.
 
 11/08/2020: Coordinated meeting times to work on messaging/authentication and began looking at how to implement.
