@@ -1,4 +1,4 @@
-### 11/14/20
+### 11/22/20
 Met with group to discuss updates. Finishing last edits to "maneuver through 3 tabs" issue for application demo. 
 
 ### 11/14/20
