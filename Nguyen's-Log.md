@@ -1,3 +1,7 @@
+**Nov 21, 2020**
+
+I created a function to collect data from our server and store it in firebase.
+
 **Nov 14, 2020**
 
 Collected RSS feeds and started creating functions to obtain links, description, the title from those RSS feeds.
