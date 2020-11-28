@@ -5,13 +5,10 @@ Our target platforms include iOS and Android. Users will also be able to add fri
 # APIs:
 For weather news, I believe we can use [WeatherStack](https://weatherstack.com/). It's free, but the only downside is you get 1000 calls/months. [ClimaCell](https://www.climacell.co/) is a better alternative.
 
-for general news, we will be using the [News API](https://newsapi.org/).
+We will create functions to scrape data from RSS feeds and also have the data stored in Firestore (Firebase). We also create API to have it available to be called if necessary. 
 
-I believe we could also use [RapidAPI](https://rapidapi.com/) for many of our other needed data.
-
-For stock-related news data, we could use [finnhub](https://finnhub.io/).
 
 
 # Framework
-We will be using Ionic, React, and Firebase as our framework.
+We will be using Ionic, React, Node.js, and Firebase as our framework.
 
