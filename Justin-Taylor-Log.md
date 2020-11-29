@@ -1,7 +1,7 @@
 ### November 29th, 2020
-Continued coding. Implemented the 3 tab system as described in the POC issues. Implemented friends functionality which includes adding/accepting friends and sending friend requests.
+Continued coding. Implemented the 3 tab system as described in the POC issues. Implemented friends functionality which includes adding/accepting friends and sending friend requests. Finished POC issue #16, #14. Implementing #14 was tricky because the 3-tab layout was not at the app-level since the tab bar was not supposed to show on the login screen.
 ### November 22nd, 2020
-Began writing code for the main app. Created the register and sign up system.
+Began writing code for the main app. Created the register and sign up system by implementing Firebase authentication. Finished POC issue #13, #12
 ### November 15th, 2020
 Nothing this week. Sick.
 ### November 8th, 2020
