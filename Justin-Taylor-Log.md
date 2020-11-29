@@ -1,3 +1,9 @@
+### November 29th, 2020
+Continued coding. Implemented the 3 tab system as described in the POC issues. Implemented friends functionality which includes adding/accepting friends and sending friend requests.
+### November 22nd, 2020
+Began writing code for the main app. Created the register and sign up system.
+### November 15th, 2020
+Nothing this week. Sick.
 ### November 8th, 2020
 Nothing this week.
 ### November 1st, 2020
