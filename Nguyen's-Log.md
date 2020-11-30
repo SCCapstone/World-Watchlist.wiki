@@ -1,3 +1,7 @@
+**Nov 30, 2020**
+
+I worked on the weather page and collaborated with Zhymir to work on the feed page. 
+
 **Nov 21, 2020**
 
 I created a function to collect data from our server and store it in firebase.
