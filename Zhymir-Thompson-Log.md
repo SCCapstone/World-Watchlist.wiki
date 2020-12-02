@@ -1,3 +1,6 @@
+### 12/2/2020
+Continued working on frontend pulling
+
 ### 11/18/2020
 Converted scraping script to set of functions for generalizing
 
