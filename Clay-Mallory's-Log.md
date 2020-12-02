@@ -1,3 +1,6 @@
+11/29/2020: Added functionality for users to block/unblock specific sources. Users can also change username and email now, though this
+ only changes a field in Firebase for now. Also build and tested an apk of the app. ~20 hours of programming this week but I forgot to take 40 seconds and update this log on time.
+
 11/22/2020: Slower week since my partner was sick. Looked into messaging implementation and discussed design and goal details with the team. Should have POC demo wrapped up entirely this wek.
 
 11/15/2020: Worked with Justin on the authentication aspect of the app and got login/registration working as well as a basic but usable interface going for both. Discussed plans to work on messaging over the next week or two and set tentative deadlines in order to have time for testing.
