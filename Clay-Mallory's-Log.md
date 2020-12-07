@@ -1,3 +1,5 @@
+12/06/2020: Made the finished version of the apk and did peer reviews. Brainstormed and opened issues to work on for next semester. 
+
 11/29/2020: Added functionality for users to block/unblock specific sources. Users can also change username and email now, though this
  only changes a field in Firebase for now. Also build and tested an apk of the app. ~20 hours of programming this week but I forgot to take 40 seconds and update this log on time.
 
