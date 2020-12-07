@@ -1,3 +1,7 @@
+**Nov 4, 2020**
+
+Brainstormed issues for next semester. Finished up poc milestone.
+
 **Nov 30, 2020**
 
 I worked on the weather page and collaborated with Zhymir to work on the feed page. 
