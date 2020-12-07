@@ -1,3 +1,6 @@
+### December 5th, 2020
+Finished coding POC. Implemented user messaging and finished the friend system.
+
 ### November 29th, 2020
 Continued coding. Implemented the 3 tab system as described in the POC issues. Implemented friends functionality which includes adding/accepting friends and sending friend requests. Finished POC issue #16, #14. Implementing #14 was tricky because the 3-tab layout was not at the app-level since the tab bar was not supposed to show on the login screen.
 ### November 22nd, 2020
