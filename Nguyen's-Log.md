@@ -2,7 +2,7 @@
 
 Nothing.
 
-**Nov 4, 2020**
+**Dec 4, 2020**
 
 Brainstormed issues for next semester. Finished up poc milestone.
 
