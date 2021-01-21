@@ -1,3 +1,6 @@
+### January 21st, 2020
+Self-assigned creating groups beta issue. Discussed behavioral testing with group members and established a meeting time for 6:00 pm on Thursdays weekly.
+
 ### December 5th, 2020
 Finished coding POC. Implemented user messaging and finished the friend system.
 
