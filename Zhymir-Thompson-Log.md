@@ -1,3 +1,6 @@
+### 1/28/2021
+Started work with Selenium for testing, started adding functions for blocking friends
+
 ### 12/2/2020
 Continued working on frontend pulling
 
