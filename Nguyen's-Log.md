@@ -1,4 +1,5 @@
 **Jan 28, 2021**
+
 I created unit tests on server-side using Jest. I created the weather subscription functions to sub/unsub.
 
 **Jan 17, 2021**
