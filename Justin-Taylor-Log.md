@@ -1,4 +1,6 @@
-### January 21st, 2020
+### January 28th, 2021
+Finished creating groups beta issue. Reworked structure of social component to facilitate different user actions such as messaging, creating groups, and adding friends.
+### January 21st, 2021
 Self-assigned creating groups beta issue. Discussed behavioral testing with group members and established a meeting time for 6:00 pm on Thursdays weekly.
 
 ### December 5th, 2020
