@@ -1,3 +1,6 @@
+### 2/1/2021
+Worked on selenium testing, added more rss feeds to firebase.
+
 ### 1/28/2021
 Started work with Selenium for testing, started adding functions for blocking friends
 
