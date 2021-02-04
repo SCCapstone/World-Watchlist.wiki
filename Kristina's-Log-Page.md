@@ -1,3 +1,6 @@
+### 2/4/21
+Met with the team to discuss deadlines and issues I was having with getting ionic to run on my computer. Issues have been fixed and I will be working on the design of the app. Creating a new issue over the weekend. 
+
 ### 1/31/21
 Met with the team to discuss responsibilities for upcoming milestones. Currently working through npm compiling issues with react.
 
