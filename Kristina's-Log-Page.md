@@ -1,5 +1,5 @@
 ### 1/31/21
-Met with the team to discuss responsibilities for upcoming milestones. Users can now upload profile pictures from their device. Currently working through npm compiling issues with react.
+Met with the team to discuss responsibilities for upcoming milestones. Currently working through npm compiling issues with react.
 
 ### 11/22/20
 Met with group to discuss updates. Finishing last edits to "maneuver through 3 tabs" issue for application demo. 
