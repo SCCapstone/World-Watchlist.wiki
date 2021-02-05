@@ -1,3 +1,7 @@
+**Feb 4, 2021**
+
+I added ESPN and Politico RSS feed news source and worked on the search topic function for the feed page.
+
 **Jan 28, 2021**
 
 I created unit tests on server-side using Jest. I created the weather subscription functions to sub/unsub.
