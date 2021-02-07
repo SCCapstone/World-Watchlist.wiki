@@ -1,3 +1,5 @@
+2/7/2021: Users' lists of blocked source shown in the app now reflects the one stored in Firebase. UI for file uploads was improved.
+
 1/31/2021: Met with the team to discuss responsibilities for upcoming milestones. Users can upload profile pictures from their device, and if they are changing their picture it updates dynamically without needing to refresh the page/app. Also made a test in Selenium for some of the Settings features.
 
 12/06/2020: Made the finished version of the apk and did peer reviews. Brainstormed and opened issues to work on for next semester. 
