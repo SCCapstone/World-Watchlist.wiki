@@ -1,3 +1,6 @@
+### 2/10/2021
+Haven't worked on anything yet this week.
+
 ### 2/1/2021
 Worked on selenium testing, added more rss feeds to firebase.
 
