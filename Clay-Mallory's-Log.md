@@ -1,3 +1,5 @@
+2/14/2021: Began working on functionality for groups to be able to upload their own profile images. Also worked on more UI enhancements and began looking at how to implement notifications. Met with team to discuss implementation detail and expectations for beta release.
+
 2/7/2021: Users' lists of blocked source shown in the app now reflects the one stored in Firebase. UI for file uploads was improved. Each profile picture is now tied to a specific user id so that each user can have a unique profile picture.
 
 1/31/2021: Met with the team to discuss responsibilities for upcoming milestones. Users can upload profile pictures from their device, and if they are changing their picture it updates dynamically without needing to refresh the page/app. Also made a test in Selenium for some of the Settings features.
