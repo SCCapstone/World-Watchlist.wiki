@@ -1,3 +1,7 @@
+**Feb 16, 2021**
+
+I worked on the feed page by creating modals for subscriptions and search functions. I worked on caching collections with firebase and capacitor storage. 
+
 **Feb 4, 2021**
 
 I added ESPN and Politico RSS feed news source and worked on the search topic function for the feed page.
