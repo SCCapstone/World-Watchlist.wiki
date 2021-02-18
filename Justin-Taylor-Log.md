@@ -1,3 +1,5 @@
+### February 18th, 2021
+Group functionality implemented. Going to rewrite the messaging soon and re-implement it for friends and groups.
 ### February 9th, 2021
 Began work on group functionality - adding members to group, removing members from group, viewing members of a group, changing nickname of a group, deleting a group, leaving a group.
 ### January 28th, 2021
