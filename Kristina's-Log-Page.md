@@ -1,3 +1,6 @@
+### 2/20/21
+Met with the team to watch certain issues get closed. Working on the UI design element and matching the color scheme throughout the app. Currently making final changes to this milestone and will continue to fix design elements throughout the rest of the creation.
+
 ### 2/4/21
 Met with the team to discuss deadlines and issues I was having with getting ionic to run on my computer. Issues have been fixed and I will be working on the design of the app. Creating a new issue over the weekend. 
 
