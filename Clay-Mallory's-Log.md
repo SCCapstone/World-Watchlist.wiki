@@ -1,3 +1,5 @@
+2/21/2021: Implemented basic functionality for push notifications. Also finished implementation of group profile pictures. I also made some minor progress on UI enhancements.
+
 2/14/2021: Began working on functionality for groups to be able to upload their own profile images. Also worked on more UI enhancements and began looking at how to implement notifications. Met with team to discuss implementation detail and expectations for beta release.
 
 2/7/2021: Users' lists of blocked source shown in the app now reflects the one stored in Firebase. UI for file uploads was improved. Each profile picture is now tied to a specific user id so that each user can have a unique profile picture.
