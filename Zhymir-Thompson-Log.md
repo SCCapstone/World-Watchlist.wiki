@@ -1,3 +1,6 @@
+### 2/23/2021
+Helped with push notifications, haven't worked on anything.
+
 ### 2/10/2021
 Haven't worked on anything yet this week.
 
