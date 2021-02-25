@@ -1,3 +1,7 @@
+**Feb 24, 2021**
+
+I again worked on the feed page by making more UI enhancements: making loading interface in sync with API search, created popups to let users know when they have subscribed, and added a local notification every time firestore has a new subscription.
+
 **Feb 16, 2021**
 
 I worked on the feed page by creating modals for subscriptions and search functions. I worked on caching collections with firebase and capacitor storage. 
