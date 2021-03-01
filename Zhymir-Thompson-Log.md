@@ -1,3 +1,6 @@
+### 2/28/2021
+Finished beta release, fully implemented groupfeed.
+
 ### 2/23/2021
 Helped with push notifications, haven't worked on anything.
 
