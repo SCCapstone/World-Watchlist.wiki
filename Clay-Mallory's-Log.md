@@ -1,3 +1,5 @@
+2/28/2021: Did some troubleshooting for the apk. Implemented the 'users can block sources' functionality. Fixed a bug that prevented a user's display name from showing in settings. Also made some changes to the landing page to make it more professional and user friendly. Changed the settings UI and implemented functionality for users to change their display name. Implemented a sign-out function. 
+
 2/21/2021: Implemented basic functionality for push notifications. Also finished implementation of group profile pictures. I also made some minor progress on UI enhancements.
 
 2/14/2021: Began working on functionality for groups to be able to upload their own profile images. Also worked on more UI enhancements and began looking at how to implement notifications. Met with team to discuss implementation detail and expectations for beta release.
