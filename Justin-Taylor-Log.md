@@ -1,3 +1,5 @@
+### February 28th, 2021
+Implemented messaging, rewrote database schema to rely on firebase uid, rewrote almost all social functions to utilize new database schema.
 ### February 18th, 2021
 Group functionality implemented. Going to rewrite the messaging soon and re-implement it for friends and groups.
 ### February 9th, 2021
