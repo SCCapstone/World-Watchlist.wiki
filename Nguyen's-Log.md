@@ -1,3 +1,7 @@
+**Mar 1, 2021**
+
+I Made an API on the server-side which got RSS feeds from google and parsed the data into JSON for the search function in the feed page, (was using rss2json.com before). I Added Ion refresh so users can refresh if they pull down in feed page to refresh articles. I Added capacitor local notifications onto the feed page.
+
 **Feb 24, 2021**
 
 I again worked on the feed page by making more UI enhancements: making loading interface in sync with API search, created popups to let users know when they have subscribed, and added a local notification every time firestore has a new subscription.
