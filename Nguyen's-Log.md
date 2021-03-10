@@ -1,3 +1,7 @@
+**Mar 9, 2021**
+
+Redesign how the news is displayed. Created some new issues for RC1 Release.
+
 **Mar 1, 2021**
 
 I Made an API on the server-side which got RSS feeds from google and parsed the data into JSON for the search function in the feed page, (was using rss2json.com before). I Added Ion refresh so users can refresh if they pull down in feed page to refresh articles. I Added capacitor local notifications onto the feed page.
