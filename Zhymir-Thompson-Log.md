@@ -1,3 +1,6 @@
+### 3/11/2021
+Added error messages to login/registration and alerts for changing username/password.
+
 ### 2/28/2021
 Finished beta release, fully implemented groupfeed.
 
