@@ -1,3 +1,6 @@
+### 3/14/21
+Worked with team to assign new issues before final release. Created app logo and will continue making edits to logo. Also continuing to make edits UI design
+
 ### 2/20/21
 Worked with team to finish up Beta release. Fixed homepage to look more professional. Made toolbar and background colors consistent throughout the app. Created new css page to fix certain page elements. Will work on group feed, social tab and settings page this upcoming week. 
 
