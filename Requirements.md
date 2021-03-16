@@ -101,11 +101,11 @@ Home Page:
 
 ![notifications](https://user-images.githubusercontent.com/70021147/95662584-f5b5b380-0b05-11eb-8a42-f67be5c8545d.PNG)
 
-7.3 Sound: User can choose if article audio autoplays
+~~7.3 Sound: User can choose if article audio autoplays~~ (No longer implementing)
 
 ![sound settings](https://user-images.githubusercontent.com/70021147/95662575-e46ca700-0b05-11eb-90f8-f1e27875c12a.PNG)
 
-7.4 User can change color settings
+~~7.4 User can change color settings~~ (No longer implementing)
 
 ![themes](https://user-images.githubusercontent.com/70021147/95662589-fbab9480-0b05-11eb-9e2c-0d1468fa0fb1.PNG)
 
