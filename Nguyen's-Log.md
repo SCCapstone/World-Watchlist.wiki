@@ -1,3 +1,7 @@
+**Mar 17, 2021**
+
+I created and implemented functions to allow users to bookmark articles.
+
 **Mar 9, 2021**
 
 Redesign how the news is displayed. Created some new issues for RC1 Release.
