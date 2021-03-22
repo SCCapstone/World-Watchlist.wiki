@@ -1,3 +1,5 @@
+3/21/2021: Worked on the profile page functionality and completed a rough version of it.
+
 3/14/2021: Finished implementing the Google login functionality. Various bug fixes. Met with the team to discuss stuff we need to do for the next deadline and assigned responsibilities.
 
 3/7/2021: Met with the team to discuss new goals. Began working on functionality to let users sign in with their Google account.
