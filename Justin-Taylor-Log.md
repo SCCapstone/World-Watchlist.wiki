@@ -1,3 +1,7 @@
+### March 23rd, 2021
+Finished read receipts and message previews
+### March 14th, 2021
+Established timeline for RC1 completion with group. Began work on read receipts and message previews.
 ### February 28th, 2021
 Implemented messaging, rewrote database schema to rely on firebase uid, rewrote almost all social functions to utilize new database schema.
 ### February 18th, 2021
