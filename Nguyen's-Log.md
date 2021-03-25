@@ -1,3 +1,7 @@
+**Mar 25, 2021**
+
+I created a function to do a daily update on the weather forecast to the firebase collection.
+
 **Mar 17, 2021**
 
 I created and implemented functions to allow users to bookmark articles.
