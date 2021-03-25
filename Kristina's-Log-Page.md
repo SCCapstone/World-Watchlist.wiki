@@ -1,3 +1,6 @@
+### 3/25/21
+Didn't get to make many changes to app design but logo has been agreed on and issue is now closed. Will continue to make UI changes
+
 ### 3/14/21
 Worked with team to assign new issues before final release. Created app logo and will continue making edits to logo. Also continuing to make edits UI design
 
