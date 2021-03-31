@@ -1,3 +1,6 @@
+### 3/31/2021
+No progress, tested setup for custom theme, but implementation would be moderately impractical.
+
 ### 3/11/2021
 Added error messages to login/registration and alerts for changing username/password.
 
