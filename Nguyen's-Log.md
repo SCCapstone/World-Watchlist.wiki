@@ -1,3 +1,7 @@
+**Apr 1, 2021**
+
+Created functions to allow users to mute specific topics.
+
 **Mar 25, 2021**
 
 I created a function to do a daily update on the weather forecast to the firebase collection.
