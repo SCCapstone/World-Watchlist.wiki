@@ -1,3 +1,5 @@
+4/4/21: Finished profile page functionality and redid the login page UI. Made other various changes to prepare for release
+
 3/31/2021: Continued work on the profile page
 
 3/21/2021: Worked on the profile page functionality and completed a rough version of it.
