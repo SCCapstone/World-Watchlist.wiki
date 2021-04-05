@@ -1,4 +1,5 @@
 ### April 3rd, 2021
+Fixed various bugs causing crashes on apk and completed allowing users to share articles to groups.
 ### March 23rd, 2021
 Finished read receipts and message previews
 ### March 14th, 2021
