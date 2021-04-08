@@ -1,3 +1,7 @@
+**Apr 8, 2021**
+
+Released app.
+
 **Apr 1, 2021**
 
 Created functions to allow users to mute specific topics.
