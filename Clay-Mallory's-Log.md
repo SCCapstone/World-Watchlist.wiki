@@ -1,3 +1,5 @@
+4/11/21: Worked on testing the app for the group we're reviewing
+
 4/4/21: Finished profile page functionality and redid the login page UI. Made other various changes to prepare for release
 
 3/31/2021: Continued work on the profile page
