@@ -1,3 +1,6 @@
+### 4/18/21
+Used the past 2-3 weeks to make changes to the UI of the app. Did not get to finish everything including the way the messages are presented. Took screenshots of main functions for app and will be working on website.
+
 ### 3/25/21
 Didn't get to make many changes to app design but logo has been agreed on and issue is now closed. Will continue to make UI changes
 
