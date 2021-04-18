@@ -1,3 +1,7 @@
+**Apr 17, 2021**
+
+Fixed a few new added issues from a different team, added two issues for another team's project.
+
 **Apr 8, 2021**
 
 Released app.
