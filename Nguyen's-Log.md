@@ -1,3 +1,7 @@
+**Apr 22, 2021**
+
+Fixed more bugs, finished designing deploying the website to preview capstone project.
+
 **Apr 17, 2021**
 
 Fixed a few new added issues from a different team, added two issues for another team's project.
