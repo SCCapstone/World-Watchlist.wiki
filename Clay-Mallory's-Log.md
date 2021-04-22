@@ -1,4 +1,4 @@
-4/19/21: Worked on the website. Got mono this week and have not been able to contribute as much.
+4/19/21: Worked on the website.
 
 4/11/21: Worked on testing the app for the group we're reviewing
 
