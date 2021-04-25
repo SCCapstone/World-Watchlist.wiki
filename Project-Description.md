@@ -3,10 +3,10 @@ Our goal is to create a news-watchlist app that will allow users to denote keywo
 Our target platforms include iOS and Android. Users will also be able to add friends and interact with other users as well as join/set-up groups.
 
 # APIs:
-We will use [ClimaCell](https://www.climacell.co/) for weather news and [LocationIQ](https://locationiq.com/) for geocoding.
+Created APIs with express.js to get google rss feed data.
 
 For news, we will create an API to scrape data from RSS feeds and also have the data stored in Firebase Firestore.
 
 # Framework
-We will be using Ionic, React, Node.js, and Firebase as our framework.
+We will be using Ionic, React, Node.js, Express.js, and Firebase as our framework.
 
