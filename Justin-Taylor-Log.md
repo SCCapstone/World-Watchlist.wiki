@@ -1,3 +1,7 @@
+### April 25th, 2021
+Finished bug fixing remaining issues. Fixed css interfering with visibility in groupview. 
+### April 17th, 2021
+Participated in bug finding milestone. Labeled incoming issues and assigned to relevant users.
 ### April 3rd, 2021
 Fixed various bugs causing crashes on apk and completed allowing users to share articles to groups.
 ### March 23rd, 2021
