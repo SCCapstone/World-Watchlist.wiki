@@ -1,3 +1,6 @@
+### 4/25/21
+Worked on final demo video. Took screen recordings and put all the groups clips together for the final presentation. 
+
 ### 4/18/21
 Used the past 2-3 weeks to make changes to the UI of the app. Did not get to finish everything including the way the messages are presented. Took screenshots of main functions for app and will be working on website. Also completed testing of the "Work Any Place" app. Provided two bugs.
 
